@@ -31,7 +31,7 @@ libwebconfig_framework_la_LDFLAGS = -lpthread -lrt -lz -lrbus
 
 if ENABLE_CCSP_SUPPORT
 libwebconfig_framework_la_CPPFLAGS += -I${PKG_CONFIG_SYSROOT_DIR}$(includedir)/ccsp
-libwebconfig_framework_la_LDFLAGS += -lccsp_common
+libwebconfig_framework_la_LDFLAGS += -lccsp_common_lite
 else
 libwebconfig_framework_la_SOURCES += webconfig_logging.c
 endif
